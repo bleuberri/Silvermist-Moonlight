@@ -1,0 +1,422 @@
+{
+    "YELLOW": {
+        "toppupil": "#96732D",
+        "bottompupil": "#B79D45",
+        "topiris": "#E6D939",
+        "bottomiris": "#FEF862"
+    },
+    "AMBER": {
+        "toppupil": "#984D23",
+        "bottompupil": "#BE6B2C",
+        "topiris": "#E09F4E",
+        "bottomiris": "#F2E37D"
+    },
+    "HAZEL": {
+        "toppupil": "#535B33",
+        "bottompupil": "#8B6145",
+        "topiris": "#8F9B5B",
+        "bottomiris": "#C9A479"
+    },
+    "PALEGREEN": {
+        "toppupil": "#3C8047",
+        "bottompupil": "#6F9A3A",
+        "topiris": "#81BC5D",
+        "bottomiris": "#DBEA8E"
+    },
+    "GREEN": {
+        "toppupil": "#2F6659",
+        "bottompupil": "#2D743B",
+        "topiris": "#50A967",
+        "bottomiris": "#77DC68"
+    },
+    "BLUE": {
+        "toppupil": "#324981",
+        "bottompupil": "#3C6998",
+        "topiris": "#6AB9DB",
+        "bottomiris": "#A8EEF0"
+    },
+    "DARKBLUE": {
+        "toppupil": "#16284E",
+        "bottompupil": "#274B82",
+        "topiris": "#3758A7",
+        "bottomiris": "#5D88CB"
+    },
+    "GREY": {
+        "toppupil": "#3A3D35",
+        "bottompupil": "#615E57",
+        "topiris": "#96918C",
+        "bottomiris": "#A9A7A3"
+    },
+    "CYAN": {
+        "toppupil": "#398798",
+        "bottompupil": "#42AAAA",
+        "topiris": "#68E1CD",
+        "bottomiris": "#C9FFF6"
+    },
+    "EMERALD": {
+        "toppupil": "#183C43",
+        "bottompupil": "#266B51",
+        "topiris": "#369389",
+        "bottomiris": "#53C18D"
+    },
+    "HEATHERBLUE": {
+        "toppupil": "#613088",
+        "bottompupil": "#375490",
+        "topiris": "#A172BE",
+        "bottomiris": "#87B2D9"
+    },
+    "SUNLITICE": {
+        "toppupil": "#664925",
+        "bottompupil": "#377EB0",
+        "topiris": "#DDD66B",
+        "bottomiris": "#9AF9FF"
+    },
+    "COPPER": {
+        "toppupil": "#521E05",
+        "bottompupil": "#743709",
+        "topiris": "#A6530F",
+        "bottomiris": "#D87C36"
+    },
+    "SAGE": {
+        "toppupil": "#2E351E",
+        "bottompupil": "#435215",
+        "topiris": "#667640",
+        "bottomiris": "#869A56"
+    },
+    "COBALT": {
+        "toppupil": "#272788",
+        "bottompupil": "#263A8F",
+        "topiris": "#4558D6",
+        "bottomiris": "#4EA8FF"
+    },
+    "PALEBLUE": {
+        "toppupil": "#3C64AB",
+        "bottompupil": "#5084A9",
+        "topiris": "#72B0F2",
+        "bottomiris": "#72B0F2"
+    },
+    "BRONZE": {
+        "toppupil": "#2A1108",
+        "bottompupil": "#4C2F14",
+        "topiris": "#7A4B1E",
+        "bottomiris": "#A67630"
+    },
+    "SILVER": {
+        "toppupil": "#6C7A82",
+        "bottompupil": "#8B959A",
+        "topiris": "#B5C3C5",
+        "bottomiris": "#D1E0DC"
+    },
+    "PALEYELLOW": {
+        "toppupil": "#A37D32",
+        "bottompupil": "#B5964F",
+        "topiris": "#E6D296",
+        "bottomiris": "#FFFAB3"
+    },
+    "GOLD": {
+        "toppupil": "#6E582C",
+        "bottompupil": "#8C7027",
+        "topiris": "#CEA646",
+        "bottomiris": "#FFFAB3"
+    },
+    "GREENYELLOW": {
+        "toppupil": "#868043",
+        "bottompupil": "#BA9B55",
+        "topiris": "#B0BE6E",
+        "bottomiris": "#F2E37D"
+    },
+    "ORANGE": {
+        "toppupil": "#82361B",
+        "bottompupil": "#A35418",
+        "topiris": "#FE6E14",
+        "bottomiris": "#FFAA40"
+    },
+    "DAWN": {
+        "toppupil": "#341A3A",
+        "bottompupil": "#5C2B43",
+        "topiris": "#B24342",
+        "bottomiris": "#B24342"
+    },
+    "DUSK": {
+        "toppupil": "#261E26",
+        "bottompupil": "#562535",
+        "topiris": "#524463",
+        "bottomiris": "#925961"
+    },
+    "AURORA": {
+        "toppupil": "#300032",
+        "bottompupil": "#15563B",
+        "topiris": "#368090",
+        "bottomiris": "#43BD8E"
+    },
+    "FOREST": {
+        "toppupil": "#06524E",
+        "bottompupil": "#3D7C62",
+        "topiris": "#64B688",
+        "bottomiris": "#E2FECB"
+    },
+    "MUSTARD": {
+        "toppupil": "#5D300A",
+        "bottompupil": "#774813",
+        "topiris": "#BA7E3B",
+        "bottomiris": "#E9A72B"
+    },
+    "EARTHY": {
+        "toppupil": "#282A18",
+        "bottompupil": "#5C3C19",
+        "topiris": "#595536",
+        "bottomiris": "#B57630"
+    },
+    "SEA": {
+        "toppupil": "#0A3045",
+        "bottompupil": "#1F5059",
+        "topiris": "#2B6F7A",
+        "bottomiris": "#7AABB8"
+    },
+    "BLUEBELL": {
+        "toppupil": "#331557",
+        "bottompupil": "#182A67",
+        "topiris": "#494998",
+        "bottomiris": "#6077CA"
+    },
+    "OLIVE": {
+        "toppupil": "#54333F",
+        "bottompupil": "#876459",
+        "topiris": "#89B071",
+        "bottomiris": "#C3CA81"
+    },
+    "CATTAIL": {
+        "toppupil": "#2D2300",
+        "bottompupil": "#3B220D",
+        "topiris": "#414A0B",
+        "bottomiris": "#785329"
+    },
+    "GRASSYGREEN": {
+        "toppupil": "#273401",
+        "bottompupil": "#4F4C15",
+        "topiris": "#717D1E",
+        "bottomiris": "#CBA863"
+    }, 
+    "FERN": {
+        "toppupil": "#002319",
+        "bottompupil": "#0B340A",
+        "topiris": "#316841",
+        "bottomiris": "#4A943F"
+    },
+    "LICHEN": {
+        "toppupil": "#565C48",
+        "bottompupil": "#65743C",
+        "topiris": "#909E6E",
+        "bottomiris": "#B0C082"
+    },
+    "MOSSY": {
+        "toppupil": "#001600",
+        "bottompupil": "#3B372C",
+        "topiris": "#445244",
+        "bottomiris": "#677053"
+    },
+    "LEAF": {
+        "toppupil": "#204B2C",
+        "bottompupil": "#276415",
+        "topiris": "#247E50",
+        "bottomiris": "#8FCD5F"
+    },
+    "AQUAMARINE": {
+        "toppupil": "#135F5F",
+        "bottompupil": "#328C70",
+        "topiris": "#75BBB4",
+        "bottomiris": "#86EEAE"
+    },
+    "CACTUS": {
+        "toppupil": "#2A4B0A",
+        "bottompupil": "#575519",
+        "topiris": "#83A05B",
+        "bottomiris": "#CC962C"
+    },
+    "MAPLE": {
+        "toppupil": "#3F0405",
+        "bottompupil": "#602E11",
+        "topiris": "#72413F",
+        "bottomiris": "#D9B283"
+    },
+    "LIME": {
+        "toppupil": "#003100",
+        "bottompupil": "#26590A",
+        "topiris": "#4E910A",
+        "bottomiris": "#A0C71E"
+    },
+    "SAND": {
+        "toppupil": "#603B23",
+        "bottompupil": "#785624",
+        "topiris": "#AC8B5B",
+        "bottomiris": "#D5B689"
+    },
+    "PERIWINKLE": {
+        "toppupil": "#3A3865",
+        "bottompupil": "#53557B",
+        "topiris": "#73709B",
+        "bottomiris": "#A5A3CC"
+    },
+    "WILDFIRE": {
+        "toppupil": "#3E1213",
+        "bottompupil": "#5A180C",
+        "topiris": "#A51F21",
+        "bottomiris": "#D05A29"
+    },
+    "WALNUT": {
+        "toppupil": "#2D1605",
+        "bottompupil": "#846E52",
+        "topiris": "#604628",
+        "bottomiris": "#604628"
+    },
+    "SWAMP": {
+        "toppupil": "#192F00",
+        "bottompupil": "#1D5342",
+        "topiris": "#4C6855",
+        "bottomiris": "#69A69B"
+    },
+    "ALGAE": {
+        "toppupil": "#224F47",
+        "bottompupil": "#5D7A6E",
+        "topiris": "#85AB78",
+        "bottomiris": "#C0CEC3"
+    },
+    "STORM": {
+        "toppupil": "#2C3048",
+        "bottompupil": "#2B465A",
+        "topiris": "#546681",
+        "bottomiris": "#6E8999"
+    },
+    "PERIDOT": {
+        "toppupil": "#5A7B64",
+        "bottompupil": "#668676",
+        "topiris": "#B1BB97",
+        "bottomiris": "#CEE0D6"
+    },
+    "MINT": {
+        "toppupil": "#269B98",
+        "bottompupil": "#49D4AA",
+        "topiris": "#82E2C8",
+        "bottomiris": "#B6F2DE"
+    },
+    "SEAFOAM": {
+        "toppupil": "#138986",
+        "bottompupil": "#26B6B9",
+        "topiris": "#6BE5E2",
+        "bottomiris": "#BDFEF6"
+    },
+    "TEAL": {
+        "toppupil": "#1F6078",
+        "bottompupil": "#4394BD",
+        "topiris": "#63C8DE",
+        "bottomiris": "#89E9D8"
+    },
+    "TURQUOISE": {
+        "toppupil": "#3C9B9D",
+        "bottompupil": "#5AC0A4",
+        "topiris": "#6AE2C9",
+        "bottomiris": "#95FAD5"
+    },
+    "SKY": {
+        "toppupil": "#5DA7CC",
+        "bottompupil": "#6EBEE0",
+        "topiris": "#88E6F6",
+        "bottomiris": "#B1F2F8"
+    },
+    "LEMON": {
+        "toppupil": "#D4A144",
+        "bottompupil": "#E8B851",
+        "topiris": "#E9D180",
+        "bottomiris": "#E5E980"
+    },
+    "UMBER": {
+        "toppupil": "#3C211C",
+        "bottompupil": "#624122",
+        "topiris": "#9C654D",
+        "bottomiris": "#CC9A6B"
+    },
+    "CHOCOLATE": {
+        "toppupil": "#3B2217",
+        "bottompupil": "#7B4C37",
+        "topiris": "#995E40",
+        "bottomiris": "#C99D7B"
+    },
+    "CITRON": {
+        "toppupil": "#916236",
+        "bottompupil": "#D2AB3B",
+        "topiris": "#EEBD54",
+        "bottomiris": "#F8E68C"
+    },
+    "BRIGHTLIME": {
+        "toppupil": "#525510",
+        "bottompupil": "#947C1D",
+        "topiris": "#AED45A",
+        "bottomiris": "#D4D25A"
+    },
+    "SEAGREEN": {
+        "toppupil": "#105553",
+        "bottompupil": "#1E9968",
+        "topiris": "#2BD1B3",
+        "bottomiris": "#91E54F"
+    },
+    "SLATE": {
+        "toppupil": "#7181A9",
+        "bottompupil": "#96A1B9",
+        "topiris": "#B3CEDC",
+        "bottomiris": "#D4E8EA"
+    }, 
+    "SPRINGGREEN": {
+        "toppupil": "#6F5433",
+        "bottompupil": "#7B7F43",
+        "topiris": "#80A96A",
+        "bottomiris": "#BACA91"
+    },
+    "FAWN": {
+        "toppupil": "#604A23",
+        "bottompupil": "#957B4E",
+        "topiris": "#A9A164",
+        "bottomiris": "#CECD93"
+    },
+    "FLAME": {
+        "toppupil": "#813F16",
+        "bottompupil": "#985714",
+        "topiris": "#BE7C2B",
+        "bottomiris": "#EBD592"
+    },
+    "CORAL": {
+        "toppupil": "#51253B",
+        "bottompupil": "#986555",
+        "topiris": "#C29080",
+        "bottomiris": "#DCB691"
+    },
+    "PINE": {
+        "toppupil": "#1D635B",
+        "bottompupil": "#2C7D49",
+        "topiris": "#65BD6C",
+        "bottomiris": "#A5D9B9"
+    },
+    "PALEFERN": {
+        "toppupil": "#30682A",
+        "bottompupil": "#56A742",
+        "topiris": "#87C458",
+        "bottomiris": "#C1E290"
+    },
+    "TAWNY": {
+        "toppupil": "#312516",
+        "bottompupil": "#896451",
+        "topiris": "#B6947E",
+        "bottomiris": "#E2C3B1"
+    },
+    "PALEGINGER": {
+        "toppupil": "#84452A",
+        "bottompupil": "#B47E3C",
+        "topiris": "#C58B71",
+        "bottomiris": "#EFCDB3"
+    },
+    "FROST": {
+        "toppupil": "#4DA7D5",
+        "bottompupil": "#72C9EE",
+        "topiris": "#7BEAEC",
+        "bottomiris": "#BEFCF5"
+    }
+}

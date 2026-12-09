@@ -1,0 +1,12 @@
+{
+    "spritesheet": "eye_masks",
+    "sprite_list": [
+        [
+            "TOPPUPIL",
+            "BOTTOMPUPIL",
+            "TOPIRIS",
+            "BOTTOMIRIS"
+        ]
+
+    ]
+}
